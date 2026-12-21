@@ -2,14 +2,14 @@
 apiVersion: kubean.io/v1alpha1
 kind: Manifest
 metadata:
-  name: "manifest-v0-41-0"
+  name: "manifest-v0-41-1"
   labels:
     kubean.io/sprayRelease: master
   annotations:
     helm.sh/resource-policy: keep
 spec:
   kubesprayVersion: "9febfa11c5037969625b295daade4bd68adf9d03"
-  kubeanVersion: "v0.41.0"
+  kubeanVersion: "v0.41.1"
   docker:
     - os: redhat
       defaultVersion: "28.3"

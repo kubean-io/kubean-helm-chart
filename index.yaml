@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   kubean:
   - apiVersion: v2
+    appVersion: v0.41.2
+    created: "2026-12-29T03:39:12.947903319Z"
+    description: A Helm chart for kubean
+    digest: 81a09e2d94e4ee24dbd57e34ba8befa5b228acb20d63d4278410fc95f793643a
+    icon: https://avatars.githubusercontent.com/u/108458246
+    name: kubean
+    type: application
+    urls:
+    - https://github.com/kubean-io/kubean-helm-chart/releases/download/kubean-v0.41.2/kubean-v0.41.2.tgz
+    version: v0.41.2
+  - apiVersion: v2
     appVersion: v0.41.1
     created: "2026-12-21T06:05:27.946371056Z"
     description: A Helm chart for kubean
@@ -2476,4 +2487,4 @@ entries:
     urls:
     - https://github.com/kubean-io/kubean-helm-chart/releases/download/kubean-v0.0.0/kubean-v0.0.0.tgz
     version: v0.0.0
-generated: "2026-12-21T06:05:27.948732473Z"
+generated: "2026-12-29T03:39:12.949054839Z"
